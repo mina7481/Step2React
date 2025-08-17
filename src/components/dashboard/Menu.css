@@ -2,7 +2,7 @@
   width: 200px;
   border-radius: 8px;
   padding: 10px;
-  
+ 
 }
 
 .menu-item {
@@ -13,10 +13,12 @@
 .menu-button {
   width: 100%;
   padding: 8px 12px;
-  background: white;
+  background: rgba(255, 255, 255, 0.986);
   border: 1px solid #ccc;
   border-radius: 4px;
   cursor: pointer;
+   color: navy;
+   
   text-align: left;
 }
 
@@ -26,7 +28,6 @@
 
 .submenu {
   margin-top: 5px;
-  
   padding: 20px;
   width: 80%;
   
