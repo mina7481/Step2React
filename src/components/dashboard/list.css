@@ -1,0 +1,9 @@
+ul{
+    background-color: rgb(2, 2, 66);
+    color: aqua;
+    list-style: none;
+    border-radius: 5px;
+    line-height: 2;
+    padding: 20px 50px ;
+    text-align: justify;
+}

@@ -3,6 +3,7 @@ import { users } from "../../components/dashboard/data"
 import List from "../../components/dashboard/list"
 import type { User } from "../../components/dashboard/type"
 import Details from "../../components/dashboard/details"
+import Menu from "../../components/dashboard/Menu"
 
 
 function Dashboard() {
@@ -16,6 +17,8 @@ const userHandler=(data:User)=>{
      <div>
        <List  compName="listCarbaran" data={users} userClick={userHandler} />
        <Details data={selectedUser} />
+       <Menu/>
+      
      </div>
     </>
   )

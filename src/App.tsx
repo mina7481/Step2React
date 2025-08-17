@@ -1,5 +1,6 @@
 
 import './App.css'
+
 import Dashboard from './pages/dashboard/Dashboard'
 
 function App() {
@@ -8,6 +9,7 @@ function App() {
   return (
     <>
      <Dashboard/>
+     
     </>
   )
 }

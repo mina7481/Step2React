@@ -1,5 +1,5 @@
 import type { User } from "./type"
-
+import './Details.css'
 function Details({data}:{data:User|null}) {
  
 

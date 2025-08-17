@@ -1,5 +1,5 @@
 import type { User } from "./type"
-
+import './list.css'
 function List({data,compName,userClick}:{data:User[],compName:string,userClick:(data:User)=>void}) {
  
 

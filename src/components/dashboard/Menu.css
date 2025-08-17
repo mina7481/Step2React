@@ -1,0 +1,48 @@
+.menu {
+  width: 200px;
+  border-radius: 8px;
+  padding: 10px;
+  
+}
+
+.menu-item {
+  list-style: none;
+  margin-bottom: 5px;
+}
+
+.menu-button {
+  width: 100%;
+  padding: 8px 12px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.menu-button:hover {
+  background: aqua;
+}
+
+.submenu {
+  margin-top: 5px;
+  
+  padding: 20px;
+  width: 80%;
+  
+}
+
+.submenu-item {
+ border-bottom: 1px solid #ccc;
+  list-style: none;
+  padding: 6px 10px;
+  background: #f1f1f116;
+  margin-bottom: 3px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.submenu-item:hover {
+  background: aqua;
+  color: navy;
+}
