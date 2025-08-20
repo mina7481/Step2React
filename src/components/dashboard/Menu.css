@@ -1,25 +1,30 @@
+*{
+  margin: 0;
+  padding: 0;
+}
 .menu {
   width: 200px;
   border-radius: 8px;
-  padding: 10px;
- 
+ display: flex;
+ position: fixed;
+ top: 0;
+ right: 0;
+ height: 100vh;
 }
 
 .menu-item {
   list-style: none;
-  margin-bottom: 5px;
+  width: 160px;
+  margin-top: -20px;
 }
 
 .menu-button {
   width: 100%;
-  padding: 8px 12px;
   background: rgba(255, 255, 255, 0.986);
-  border: 1px solid #ccc;
   border-radius: 4px;
   cursor: pointer;
    color: navy;
-   
-  text-align: left;
+  text-align: right;
 }
 
 .menu-button:hover {
@@ -27,10 +32,9 @@
 }
 
 .submenu {
-  margin-top: 5px;
-  padding: 20px;
-  width: 80%;
-  
+  margin-top: -5px;
+  padding: 20px;  
+  text-align: right;
 }
 
 .submenu-item {

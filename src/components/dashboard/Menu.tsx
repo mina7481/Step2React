@@ -9,9 +9,9 @@ type MenuItem = {
 
 const menuData: MenuItem[] = [
   { label: "خانه" },
-  { label: "محصولات", subItems: ["اسامی", "رده سنی", " آدرس"] },
-  { label: "درباره ما" },
-  { label: "تماس با ما" },
+  { label: "مشخصات", subItems: ["نام", "رده سنی", " آدرس"] },
+  { label: "ثبتنام شدگان" },
+  { label: "جدول" },
 ];
 
 const Menu: React.FC = () => {
