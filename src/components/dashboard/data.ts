@@ -9,19 +9,19 @@ export const users: User[] = [
     joinDate: "2022-03-15",
     skills: ["React", "TypeScript", "Node.js"],
     email: "r.mohammadi@example.com",
-    salary: 50000000
+    salary: 50000000,
+    address: "",
+    userName: "5",
   },
   {
     id: 2,
     name: "فاطمه کریمی",
     age: 28,
     isActive: false,
-    address: {
-      city: "تهران",
-      street: "جمهوری"
-    },
+    address: "",
     phone: "+989123456789",
-    lastLogin: "2023-05-10T14:30:00Z"
+    lastLogin: "2023-05-10T14:30:00Z",
+    userName: "4",
   },
   {
     id: 3,
@@ -31,7 +31,9 @@ export const users: User[] = [
     role: "توسعه دهنده ارشد",
     teamSize: 5,
     isManager: true,
-    certifications: ["AWS Certified", "Scrum Master"]
+    certifications: ["AWS Certified", "Scrum Master"],
+    address: "",
+    userName: "3",
   },
   {
     id: 4,
@@ -40,10 +42,8 @@ export const users: User[] = [
     isActive: true,
     education: "کارشناسی ارشد مهندسی نرم افزار",
     grades: [18.5, 19.25, 17.75],
-    preferences: {
-      theme: "dark",
-      language: "فارسی"
-    }
+    address: "",
+    userName: "1",
   },
   {
     id: 5,
@@ -53,15 +53,17 @@ export const users: User[] = [
     projects: [
       {
         title: "سیستم مدیریت فروش",
-        completed: true
+        completed: true,
       },
       {
         title: "اپلیکیشن موبایل",
-        completed: false
-      }
+        completed: false,
+      },
     ],
     status: "فعال",
     lastPromotion: "2023-01-15",
-    rating: 4.8
-  }
+    rating: 4.8,
+    address: "",
+    userName: "2",
+  },
 ];

@@ -1,8 +1,3 @@
-interface Address {
-  city: string;
-  street: string;
-}
-
 interface Project {
   title: string;
   completed: boolean;
@@ -16,11 +11,12 @@ interface Preferences {
 export interface User {
   id: number;
   name: string;
+  userName: string;
+  address: string;
   age: number;
   isActive: boolean;
   joinDate?: string;
   skills?: string[];
-  address?: Address;
   salary?: number;
   projects?: Project[];
   email?: string;
@@ -41,3 +37,8 @@ export interface User {
   rating?: number;
 }
 
+export type BasicUser = Pick<User, 'id' | 'name'>;
+// type BasicUser = {
+//   id: string;
+//   name: string;
+// };
